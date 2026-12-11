@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trang cá nhân của Minh An Tran với các dự án thực hành về Linux, Docker và hạ tầng.">
+  <meta name="theme-color" content="#f5f5ed">
+  <title>Minh An Tran · Trang cá nhân</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f5ed;
+      --ink: #192a21;
+      --muted: #4c5c50;
+      --accent: #d6ee9b;
+      --line: #ccd3c4;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.6; }
+    a { color: inherit; text-underline-offset: .25em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+    .wrap { width: min(100% - 3rem, 69rem); margin-inline: auto; }
+    header, footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    header { padding-block: 1.25rem; border-bottom: 1px solid var(--line); }
+    header a { font-weight: 650; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; }
+    .hero { padding: clamp(4.25rem, 11vw, 9rem) 0 clamp(3rem, 8vw, 6rem); }
+    h1, h2, h3, p { margin: 0; }
+    h1 {
+      max-width: 11ch;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 500;
+      font-size: clamp(3.7rem, 10vw, 8rem);
+      letter-spacing: -.065em;
+      line-height: .98;
+    }
+    .hero p { max-width: 32rem; margin-top: 1.5rem; color: var(--muted); font-size: 1.125rem; }
+    .hero a {
+      display: inline-block; margin-top: 1.6rem; padding: .65rem 1.1rem;
+      background: var(--ink); color: var(--paper); border-radius: .35rem;
+      text-decoration: none; font-weight: 650;
+    }
+    .hero a:hover { background: #31483a; }
+    section { padding: 2rem 0 4rem; border-top: 1px solid var(--line); }
+    h2 { font-size: 1.25rem; margin-bottom: 1rem; }
+    .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    article { padding: clamp(1.2rem, 3vw, 2.15rem); border-radius: .65rem; background: #e8ecdf; }
+    article:first-child { background: var(--accent); }
+    h3 { font-size: 1.5rem; line-height: 1.2; margin-bottom: .65rem; }
+    article p { max-width: 36ch; }
+    article a { display: inline-block; margin-top: .8rem; font-weight: 650; }
+    footer { padding-block: 1.25rem 2.5rem; border-top: 1px solid var(--line); color: var(--muted); }
+    @media (max-width: 580px) {
+      .wrap { width: calc(100% - 2rem); }
+      .projects { grid-template-columns: 1fr; }
+      footer { align-items: flex-start; flex-direction: column; gap: .25rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a href="./">Minh An Tran</a>
+    <nav aria-label="Điều hướng chính">
+      <a href="#du-an">Dự án</a>
+      <a href="https://github.com/minhan45cd37e9-web">GitHub</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <h1>Minh An Tran</h1>
+      <p>Trang cá nhân về những gì mình đang thực hành với Linux, Docker và GitHub.</p>
+      <a href="#du-an">Xem dự án <span aria-hidden="true">↓</span></a>
+    </div>
+    <section id="du-an" aria-labelledby="du-an-title">
+      <h2 id="du-an-title">Dự án</h2>
+      <div class="projects">
+        <article>
+          <h3>Linux Desktop Lab</h3>
+          <p>Môi trường Ubuntu chạy trong Docker, truy cập qua RDP để thử nghiệm công cụ phát triển và làm việc từ xa.</p>
+        </article>
+        <article>
+          <h3>Trang cá nhân</h3>
+          <p>Một website tĩnh viết bằng HTML và CSS, xuất bản qua GitHub Pages.</p>
+          <a href="https://github.com/minhan45cd37e9-web/minhan45cd37e9-web.github.io">Xem mã nguồn <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <p>Minh An Tran</p>
+    <a href="https://github.com/minhan45cd37e9-web">@minhan45cd37e9-web</a>
+  </footer>
+</body>
+</html>
